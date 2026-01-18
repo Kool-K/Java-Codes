@@ -1,0 +1,8 @@
+Arrays
+int arr[]=new int[10];
+this is the way arrays are declared in java
+
+explicit init
+int arr[]={2,4,5,23,4,43} 
+
+arr.len() returns total no of elements in the array

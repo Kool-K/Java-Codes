@@ -1,0 +1,120 @@
+Package= predefined folder = present in jdk
+packagaes like java.util have predefined classes and their .class files
+
+after compilation of program, for all the classes written in the pgm a .class file is created
+package stores these .class files as well
+
+
+so java.util
+java is main util is its sub package
+main folder and sub folder
+
+c madhe headerfiles and java madhe packagaes
+
+predefined classes are present in predefined packagaes
+
+java.util has Scanner class
+
+in java for new object of class we always do 
+
+Student s= new Student();
+
+
+Java madhe private and public is written before every data member and function 
+main function in JAVA is written INSIDE a class it is static
+
++ operator is used to concatenate strings
+
+system.out.println("Hello World")
+
+System class belongs to java.lang package
+
+
+Predefined classes that belong to java.lang package i.e system and string don't need the import statement, java.lang classes are present while writing code
+
+Predefined classes like String start with capslock
+start of every new class with multiple words is capslock
+
+static members do not need objects to access data of class they can directly be accessed with the class name.
+
+
+Printstream belons to java.io but we don't need to import printstream coz we are nto uing it directly 
+Println is a predef function of Printstream
+
+static member -> accessed by classname.operator access
+
+system.out.println("")
+
+out is static data member of system and object of printstream
+using out we are accessing println, both are part of printstream class
+
+System.out produces printstream object so we are able to access println
+
+main()
+defined inside the class 
+public static void main(string args[])
+{
+    this syntax is MUST for java main function
+
+    it takes a string array argument
+    since main is a static function of the class it still cannot access the non -static datamembers directly even if they are of the same class
+
+    Student s=new Student();
+    s.accept();
+    s.display();
+}
+
+cmd line to run pgm;
+pgm_name.java
+java Student  (java space classname having main function)
+
+
+Taking input 
+Scanner sc=new Scanner(System.in);
+
+
+System.in returns an object of inputstream class 
+this object we are passing in Scanner class input stream= keyboard output stream = monitor
+
+system class must contain 
+class System{
+    static  Printstream out = new Printstream()
+    static  Inputstream in=new Inputstream()
+}
+
+
+Next is predefined fn of Scanner
+called on object coz it's not static
+
+String name;
+System.out.println("enter string")
+name=sc.next();
+System.out.println("The name is:"+name);
+this is the way to take input
+next takes input from user and returns it AS STRING 
+
+
+accepting integer input from the user
+
+int i;
+System.out.println("enter int")
+i=sc.nextInt();
+//in java predef functions start from small letter, for multiple words new words start with caps lock on
+
+
+acepting float values from user
+float f;
+Systen.out.println("Enter a float")
+f=nextFloat();
+System.out.println("The float value is:"+f);
+
+
+Math.function name for math functions
+
+for all math functions the return type is double
+
+
+classes in java can be either public or can have default access modifier
+not private or protected
+thak thak nijo mone durete amhi shudhu basoriro shurete 
+ti pari asmanichi ti pari asmannichi 
