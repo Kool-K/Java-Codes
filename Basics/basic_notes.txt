@@ -6,7 +6,9 @@ package stores these .class files as well
 
 
 so java.util
-java is main util is its sub package
+java is main util is its sub Package
+
+
 main folder and sub folder
 
 c madhe headerfiles and java madhe packagaes
